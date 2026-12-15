@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --font-display: "Archivo", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, monospace;
+
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+/* StoreScore is a dark scanner console in both system modes: near-black ink,
+   panel surfaces, signal-green accent. */
+:root {
+  color-scheme: dark;
+  --bg: #0b0e11;
+  --surface: #12161b;
+  --surface-alt: #171d24;
+  --text: #edf2f0;
+  --dim: #8a97a5;
+  --border: #232b33;
+  --accent: #3ddc84;
+  --on-accent: #06281a;
+  --accent-ink: #06281a;
+  --amber: #f5b83d;
+  --coral: #ef6461;
+  --radius: 12px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0e11;
+    --surface: #12161b;
+    --surface-alt: #171d24;
+    --text: #edf2f0;
+    --dim: #8a97a5;
+    --border: #232b33;
+    --accent: #3ddc84;
+    --on-accent: #06281a;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
